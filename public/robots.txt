@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tangail-er-polapan.onrender.com/sitemap.xml
